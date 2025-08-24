@@ -1,70 +1,56 @@
-# Welcome to your Expo app 👋
+# TempMonitoringApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-
-# TempMonitoringApp (Proof of Concept)
+A React Native + TypeScript proof-of-concept for monitoring refrigerated beer containers for a craft brewery's delivery.
 
 ## Highlights
-- Modular project structure with `screens/`, `components/`, `types/`, `api/`, and `navigation/` folders
-- React Navigation with tabbed navigation and placeholders for future features
-- Add new beer (name, temp range) and view all beers with temperature status (green/red)
-- API integration for real-time temperature per container
-- TypeScript throughout for safety and clarity
+
+- Modern React Native project using TypeScript
+- Modular, maintainable component structure (BeerCard, BeerHeader, BeerList, etc.)
+- Real-time temperature status with color coding (green/red)
+- Add/view beers with name, temp range, and image
+- Navigation structure
+- Easy to extend for future features
+
+## Q & A
+
+**1. How does navigation work in this app?**  
+A: Navigation is handled using Expo Router, which works similarly to Next.js page-based routing. Each file in the `app/` directory becomes a route, making it easy to add or modify screens.
+
+**2. How can I handle the state of the beers? Should I use Zustand or TanStack Query?**  
+A: For this spike, local state is used for simplicity. For a scalable production app, consider Zustand for state management and React TanStack Query for API data fetching/caching.
+
+**3. How does designing in CSS work in React Native?**  
+A: Styling is done using JavaScript objects, similar to CSS-in-JS. You define styles as objects (using `StyleSheet.create`) and apply them to components. While the syntax is similar to CSS, some names are camelCased (e.g., `backgroundColor` instead of `background-color`).
+
+## What to Improve Next
+
+1. Integrate React TanStack Query for robust API handling
+2. Use React Hook Form with Yup or Zod for form validation
+3. Consider a design library (e.g., NativeBase, Tamagui) for consistent UI
+4. Add a global state store (e.g., Zustand, Redux)
+5. Extract and reuse custom hooks
+6. Organize utility files (local and global)
+7. Further separate components to minimize unnecessary re-renders
+8. Optimize performance (memoization, virtualization, etc.)
+9. Add tests (unit, integration, E2E)
+10. Add error/loading states and user feedback
+11. Implement authentication and user roles if needed
+12. Polish UI/UX and accessibility
+
+## Assumptions & Decisions
+
+- The app is a frontend spike, so only local state is used for beers.
+- API integration is mocked; real API calls can be added easily.
+- The structure is designed for clarity and maintainability.
+- Delete functionality is present for demo purposes but can be removed to match the brief.
 
 ## How to Run
-1. Install dependencies:
-   ```sh
-   npm install
-   ```
-2. Start the Expo app:
-   ```sh
-   npx expo start
-   ```
 
+1. Clone the repo
+2. Run `npm install`
+3. Start the app: `npx expo start`
+
+## Notes
+
+- I had no prior experience with React Native before this project, so I dedicated extra hours to learning via YouTube, documentation, and with the assistance of AI tools.
+- This project is a foundation for future development. The codebase is intentionally simple and modular to make it easy for the team to extend.
