@@ -48,3 +48,23 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+# TempMonitoringApp (Proof of Concept)
+
+## Highlights
+- Modular project structure with `screens/`, `components/`, `types/`, `api/`, and `navigation/` folders
+- React Navigation with tabbed navigation and placeholders for future features
+- Add new beer (name, temp range) and view all beers with temperature status (green/red)
+- API integration for real-time temperature per container
+- TypeScript throughout for safety and clarity
+
+## How to Run
+1. Install dependencies:
+   ```sh
+   npm install
+   ```
+2. Start the Expo app:
+   ```sh
+   npx expo start
+   ```
+
